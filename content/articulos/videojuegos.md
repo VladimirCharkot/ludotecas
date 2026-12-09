@@ -19,6 +19,8 @@ Actualmente ofrecemos capacitaciones de **Introducción a la programación de vi
 
 Si querés profundizar en el marco desde el que pensamos esta línea, podés consultar nuestro [marco teórico](https://drive.google.com/file/d/1hv0nVWmp5prA7Izu1ZP_FtX0I3cDwngC/view?usp=sharing), linkeado también en la portada de este sitio.
 
+También está disponible la [lista de proyectos de la capacitación 2025](/scratch/proyectos-capacitacion) como guía de referencia para el desarrollo de proyectos de Scratch en el marcos de las capacitaciones.
+
 ## Grabaciones
 
 Te compartimos las playlists con las grabaciones de nuestras capacitaciones de 2025 y 2026:
