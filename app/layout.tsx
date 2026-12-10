@@ -52,11 +52,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://ludotecaseducacion.co"),
   title: "Ludotecas, Ajedrez y Go",
   description:
-    "Programa Ludotecas, Ajedrez y Go de la Subdirección de Participación, Derechos y Comunidad del Ministerio de Educación de la Provincia de Córdoba",
+    "Programa Ludotecas, Ajedrez y Go de la Dirección de Participación, Derechos y Comunidad del Ministerio de Educación de la Provincia de Córdoba",
   openGraph: {
     title: "Ludotecas, Ajedrez y Go",
     description:
-      "Programa Ludotecas, Ajedrez y Go de la Subdirección de Participación, Derechos y Comunidad del Ministerio de Educación de la Provincia de Córdoba",
+      "Programa Ludotecas, Ajedrez y Go de la Dirección de Participación, Derechos y Comunidad del Ministerio de Educación de la Provincia de Córdoba",
     url: "https://ludotecaseducacion.co",
     siteName: "Ludotecas, Ajedrez y Go",
     images: [

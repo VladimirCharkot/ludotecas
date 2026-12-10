@@ -1,8 +1,8 @@
 import { Box, Center, Flex } from "@mantine/core"
 import Image from "next/image"
 import {
-  LogoSubdireccion,
   LogoDireccion,
+  LogoDireccionGeneral,
   LogoBienCba,
   LogoSecretaria,
   LogoMinisterio,
@@ -36,9 +36,9 @@ export default function Footer() {
             justify="space-between"
             align={{ base: "start", sm: "flex-end" }}
           >
-            <LogoSubdireccion />
+            <LogoDireccion />
             <div className="flex flex-nowrap justify-between w-full md:w-max">
-              <LogoDireccion />{" "}
+              <LogoDireccionGeneral />{" "}
               <LogoBienCba
                 variante="texto-blanco"
                 className="block md:hidden w-8"

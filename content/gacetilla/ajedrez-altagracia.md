@@ -8,7 +8,7 @@ descripcion: El pasado martes 5 de mayo estuvimos en Alta Gracia con una jornada
 
 ## Ajedrez educativo en Alta Gracia
 
-En el Centro de la Cultura, la ciudad de Alta Gracia, el día martes 5 de mayo, se llevó a cabo el curso de Formación Docente **“El Ajedrez Educativo llega a las aulas para recrear las escuelas”**, organizado por el equipo de **Ludotecas, ajedrez y Go de la Subdirección de Participación, Derechos y Comunidad.**
+En el Centro de la Cultura, la ciudad de Alta Gracia, el día martes 5 de mayo, se llevó a cabo el curso de Formación Docente **“El Ajedrez Educativo llega a las aulas para recrear las escuelas”**, organizado por el equipo de **Ludotecas, ajedrez y Go de la Dirección de Participación, Derechos y Comunidad.**
 
 Docentes de varias localidades se reunieron, aprovechando la cercanía y la oportunidad de aprender ajedrez educativo, con el objetivo de incorporar esta herramienta en sus aulas. Durante la jornada, compartieron experiencias, estrategias didácticas y recursos prácticos, reconociendo el potencial del ajedrez para fomentar habilidades como el **pensamiento crítico, la resolución de problemas y la colaboración entre estudiantes**. La interacción y el intercambio de ideas no sólo fortalecieron su práctica pedagógica, sino que también crearon un espacio de comunidad donde la pasión por la educación se entrelaza con la atracción por este milenario juego.
 

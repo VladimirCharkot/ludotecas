@@ -46,17 +46,17 @@ export const LogoSecretaria = () => (
   />
 )
 
-export const LogoDireccion = () => (
+export const LogoDireccionGeneral = () => (
   <Reparticion
-    pie="Dirección General de"
+    pie="Subsecretaría de"
     titulo="Bienestar Educativo"
     className="text-[0.6em] md:text-[0.5em] lg:text-[0.7em]"
   />
 )
 
-export const LogoSubdireccion = () => (
+export const LogoDireccion = () => (
   <Reparticion
-    pie="Subdirección de"
+    pie="Dirección de"
     titulo="Participación, Derechos y Comunidad"
     className="text-[0.6em] max-w-[22em] md:max-w-[12em] md:text-[0.35em] lg:max-w-[15em] lg:text-[0.48em]"
   />
