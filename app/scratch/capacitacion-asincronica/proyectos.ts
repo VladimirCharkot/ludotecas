@@ -9,6 +9,7 @@ export const proyectos: ProyectoScratch[] = [
   { titulo: "Mate clicker", id: "731392331" },
   { titulo: "Generador de música", id: "467863288" },
   { titulo: "Proyecto abrazo", id: "424996327" },
+  { titulo: "Contando una historia", id: "563574295" },
   { titulo: "Tangram", id: "1219109432" },
   { titulo: "Efecto condicional", id: "1213222360" },
   { titulo: "Laberinto 1", id: "568361775" },
