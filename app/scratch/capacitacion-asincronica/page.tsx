@@ -73,9 +73,9 @@ export default function ActividadesCapacitacionPage() {
         aparecen en estos juegos y en la programación con Scratch?
       </Text>
       <Text>
-        <span className="font-semibold">Escuela de verano:</span> Entregá tu
-        respuesta como link de Google Drive mediante la plataforma de la escuela
-        de verano.
+        <span className="font-semibold">Escuela de verano:</span> No hace falta
+        que envíes esta respuesta. En su lugar, completás los formularios
+        multiple choice. Igual te invitamos a ponderar en torno a la pregunta.
       </Text>
 
       <Title order={3}>Módulo 2</Title>
