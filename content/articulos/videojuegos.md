@@ -19,9 +19,9 @@ Actualmente ofrecemos capacitaciones de **Introducción a la programación de vi
 
 Si querés profundizar en el marco desde el que pensamos esta línea, podés consultar nuestro [marco teórico](https://drive.google.com/file/d/1hv0nVWmp5prA7Izu1ZP_FtX0I3cDwngC/view?usp=sharing), linkeado también en la portada de este sitio.
 
-También está disponible la [guía de capacitación autoasistida](/scratch/capacitacion-asincronica) como referencia para el desarrollo de proyectos de Scratch en el marco de las capacitaciones asincrónicas. ¡Podés tomar la capacitación a tu ritmo y presentar tu proyecto final en las instancias de evaluación y certificación!
+<!-- También está disponible la [guía de capacitación autoasistida](/scratch/capacitacion-asincronica) como referencia para el desarrollo de proyectos de Scratch en el marco de las capacitaciones asincrónicas. ¡Podés tomar la capacitación a tu ritmo y presentar tu proyecto final en las instancias de evaluación y certificación! -->
 
-El próximo ciclo de certificaciones va a ser con la Escuela de Verano de la Red de formación permanente. ¡Te invitamos a participar!
+<!-- El próximo ciclo de certificaciones va a ser con la Escuela de Verano de la Red de formación permanente. ¡Te invitamos a participar! -->
 
 ## Grabaciones
 
